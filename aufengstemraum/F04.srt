@@ -27,22 +27,22 @@ Meter zusammenschrumpfen, mit Sofa,
 Fernseher und Geschirr darin.
 
 7
-00:00:23,448 --> 00:00:27,528
+00:00:23,448 --> 00:00:28,167
 Wohin verschwindet ein halbes
 Haus? Das siehst du gleich.
 
 8
-00:00:27,568 --> 00:00:31,635
-Aber es gibt etwas in dieser Familie,
+00:00:28,207 --> 00:00:31,638
+Aber es gibt etwas in diesem Leben,
 das man nicht einklappen kann.
 
 9
-00:00:31,804 --> 00:00:33,085
+00:00:31,804 --> 00:00:32,965
 Und das ist der Grund,
 
 10
-00:00:33,125 --> 00:00:37,627
-warum manche von ihnen am Montag in
+00:00:33,005 --> 00:00:37,720
+warum manche Familien am Montag in
 zwei verschiedenen Städten aufwachen.
 
 11
@@ -59,18 +59,18 @@ stehen weiße Kästen, dicht an dicht.
 Als Besucher läufst du daran vorbei.
 
 14
-00:00:48,838 --> 00:00:51,438
+00:00:48,838 --> 00:00:51,078
 Dabei wohnt hier fast das ganze Volksfest.
 
 15
-00:00:51,478 --> 00:00:54,898
+00:00:51,118 --> 00:00:53,858
 Rund 5.600 Familienbetriebe
 gibt es in Deutschland,
 
 16
-00:00:54,938 --> 00:00:58,655
-und auf ihre Feste kommen im Jahr
-fast 200 Millionen Besucher.
+00:00:53,898 --> 00:00:58,143
+und die Volksfeste zählen im
+Jahr fast 200 Millionen Besuche.
 
 17
 00:00:58,825 --> 00:01:02,529
@@ -393,13 +393,13 @@ Wohnwagen, Schlafwagen und Küchenwagen.
 100 Leute hat er mitgebracht.
 
 83
-00:05:18,682 --> 00:05:20,401
-So steht es damals in der Zeitung,
+00:05:18,682 --> 00:05:23,981
+So steht es damals in der Zeitung, und dort
+steht sogar die Zahl seiner Glühbirnen.
 
 84
-00:05:20,442 --> 00:05:26,872
-und die Reporter haben sogar seine
-Glühbirnen gezählt. Es waren rund 32.500.
+00:05:24,021 --> 00:05:26,291
+Es waren rund 32.500.
 
 85
 00:05:27,572 --> 00:05:30,045
@@ -412,18 +412,18 @@ Die Straße ist zu schmal für ein Zuhause.
 Also haben sie Wagen aneinandergehängt.
 
 87
-00:05:35,009 --> 00:05:37,430
+00:05:35,009 --> 00:05:37,069
 Vorn wird gewohnt, hinten wird gekocht,
 
 88
-00:05:37,470 --> 00:05:41,129
+00:05:37,110 --> 00:05:40,669
 und dazwischen verbindet sie
 eine geschlossene Veranda.
 
 89
-00:05:41,170 --> 00:05:46,312
-Erst in den 1960er Jahren hat jemand
-die Idee mit den ausfahrbaren Wänden.
+00:05:40,709 --> 00:05:44,687
+Seit den 1960er Jahren gibt es
+dann auch Wände zum Ausfahren.
 
 90
 00:05:47,012 --> 00:05:51,650
@@ -953,14 +953,14 @@ zusammen mit ihren Geschwistern.
 Nur gibt es dieses Internat nicht mehr.
 
 201
-00:12:42,429 --> 00:12:45,490
-Und eine andere Familie hat
-sich genau dafür entschieden.
+00:12:42,429 --> 00:12:48,930
+Eine andere Familie hat eine eigene Lösung
+gefunden. Das ZDF hat sie 2025 begleitet.
 
 202
-00:12:45,529 --> 00:12:52,533
-Das ZDF hat sie 2025 begleitet. Sie wohnen
-in der Saison hinter ihrem Karussell.
+00:12:48,970 --> 00:12:51,735
+Sie wohnen in der Saison
+hinter ihrem Karussell.
 
 203
 00:12:52,702 --> 00:12:54,543
@@ -987,87 +987,83 @@ Am Montag wachen sie in zwei Städten auf.
 Nicht, weil der Wagen zu klein wäre.
 
 208
-00:13:13,567 --> 00:13:14,807
-Er wäre groß genug.
+00:13:13,567 --> 00:13:18,369
+Er wäre groß genug. Aber eine feste
+Schulklasse passt in keinen Erker.
 
 209
-00:13:14,847 --> 00:13:18,919
-Aber eine Freundschaft in der ersten
-Klasse passt in keinen Erker.
-
-210
 00:13:19,620 --> 00:13:23,845
 Und trotzdem wollen viele nichts anderes.
 Oft macht es schon die fünfte Generation.
 
-211
+210
 00:13:23,884 --> 00:13:27,586
 Der junge Mann, der als Baby
 an der Kasse geschlafen hat,
 
-212
+211
 00:13:27,625 --> 00:13:31,533
 sitzt heute selbst am Mikrofon
 und schickt das Karussell los.
 
-213
+212
 00:13:32,234 --> 00:13:33,994
 Im Winter ist dann Ruhe.
 
-214
+213
 00:13:34,033 --> 00:13:37,153
 Die Familie wohnt wieder in
 Augsburg, im Haus der Eltern,
 
-215
+214
 00:13:37,193 --> 00:13:39,774
 und keiner muss etwas festbinden.
 
-216
+215
 00:13:39,945 --> 00:13:43,525
 Und der Junge kann in Augsburg jeden
 Morgen in dieselbe Schule gehen,
 
-217
+216
 00:13:43,565 --> 00:13:49,111
 zu der Lehrerin, die ihm sonst nur
 Aufgaben schickt. Dann ist wieder Ostern.
 
-218
+217
 00:13:49,812 --> 00:13:55,572
 Also, einmal noch von vorn. Das Geschirr
 ist fest, der Fernseher ist oben.
 
-219
+218
 00:13:55,611 --> 00:13:59,112
 Einer zieht den Schlauch
 ab, einer den Stecker,
 
-220
+219
 00:13:59,152 --> 00:14:01,996
 und der Deckel kommt
 zurück auf den Schacht.
 
-221
+220
 00:14:02,167 --> 00:14:06,511
 Die Wände fahren ein. Aus 4,80
 Metern werden zweieinhalb.
 
-222
+221
 00:14:07,211 --> 00:14:12,096
 Auf der Wiese bleibt ein helles Rechteck,
 wo eben noch ein Haus gestanden hat.
 
-223
+222
 00:14:12,135 --> 00:14:15,591
 Und in ein paar Tagen klingelt in
 einer anderen Stadt ein Wecker,
 
-224
+223
 00:14:15,631 --> 00:14:18,014
 und ein Junge packt seinen Ranzen.
 
-225
+224
 00:14:18,183 --> 00:14:22,453
 Vor der Tür ist alles neu.
 Dahinter ist alles wie immer.
