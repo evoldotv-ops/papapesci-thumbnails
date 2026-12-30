@@ -71,23 +71,23 @@ Dazu 20 Kubikmeter Luft, für alles
 und für jeden, der darin atmet.
 
 16
-00:00:57,576 --> 00:00:59,236
+00:00:57,576 --> 00:00:58,856
 Jetzt kommen die Möbel.
 
 17
-00:00:59,276 --> 00:01:02,695
+00:00:58,896 --> 00:01:02,216
 Ein Bett, ein Stuhl, ein
 Tisch und ein Schrank,
 
 18
-00:01:02,735 --> 00:01:06,575
+00:01:02,256 --> 00:01:05,655
 so ist zum Beispiel in Berlin-Tegel
 jede Zelle eingerichtet.
 
 19
-00:01:06,615 --> 00:01:11,043
-Eine Matratze im Gefängnis ist zwei
-Meter lang und 80 Zentimeter breit.
+00:01:05,695 --> 00:01:11,108
+Die Matratze ist zwei Meter lang und 80
+Zentimeter breit, wie in Sachsen-Anhalt.
 
 20
 00:01:11,213 --> 00:01:14,393
@@ -137,933 +137,935 @@ damit beide gleichzeitig herumlaufen.
 Einer geht, der andere sitzt.
 
 30
-00:01:53,067 --> 00:01:55,887
+00:01:53,067 --> 00:01:54,527
 Eigentlich soll das gar nicht so sein.
 
 31
-00:01:55,927 --> 00:02:01,638
-Nachts soll jeder allein in seiner Zelle
-liegen, so steht es im Strafvollzugsgesetz.
+00:01:54,567 --> 00:01:57,007
+Nachts soll jeder allein
+in seiner Zelle liegen,
 
 32
+00:01:57,048 --> 00:02:00,197
+so stand es damals im
+Strafvollzugsgesetz des Bundes.
+
+33
 00:02:01,808 --> 00:02:06,587
 Für Gefängnisse, die vor 1977 gebaut
 wurden, gibt es aber eine Ausnahme,
 
-33
+34
 00:02:06,628 --> 00:02:09,580
 solange der Platz fehlt.
 Und der Platz fehlt oft.
 
-34
-00:02:09,751 --> 00:02:14,850
-Knapp 44.000 Menschen haben im Frühjahr
-2025 in Deutschland eine Strafe abgesessen,
-
 35
-00:02:14,890 --> 00:02:19,706
-und wer noch auf sein Urteil wartet,
-ist da nicht einmal mitgezählt.
+00:02:09,751 --> 00:02:15,531
+Knapp 44.000 Menschen waren im Frühjahr
+2025 in Deutschland in Strafhaft oder
 
 36
+00:02:15,570 --> 00:02:18,471
+Sicherungsverwahrung, und wer
+noch auf sein Urteil wartet,
+
+37
+00:02:18,510 --> 00:02:20,032
+ist da nicht einmal mitgezählt.
+
+38
 00:02:20,407 --> 00:02:24,007
 Unser Mann kommt 2007 in so eine
 Zelle, in Nordrhein-Westfalen.
 
-37
+39
 00:02:24,046 --> 00:02:27,847
 Die Mitgefangenen wechseln
 immer wieder, und er sagt,
 
-38
+40
 00:02:27,887 --> 00:02:32,028
 alle seien starke Raucher gewesen. Eine
 eigene Lüftung hat der Raum nicht.
 
-39
+41
 00:02:32,199 --> 00:02:33,979
 Er bittet um eine andere Zelle.
 
-40
+42
 00:02:34,019 --> 00:02:39,740
 Die Antwort: Das Haus sei überbelegt, es
 gebe eine Warteliste. Also bleibt er.
 
-41
+43
 00:02:39,909 --> 00:02:42,293
 Und so sieht dann ein Tag aus.
 
-42
+44
 00:02:42,992 --> 00:02:45,593
 Wecken um 5 Uhr 45,
 
-43
+45
 00:02:45,633 --> 00:02:49,533
 so steht es auf dem Musterplan der
 Justiz in Nordrhein-Westfalen.
 
-44
+46
 00:02:49,573 --> 00:02:52,159
 Eine Viertelstunde
 später geht die Tür auf.
 
-45
+47
 00:02:52,330 --> 00:02:56,550
 Einer schaut herein, ob noch alle
 da sind und ob es allen gut geht.
 
-46
+48
 00:02:56,590 --> 00:03:00,730
 In der Anstalt Sehnde bei Hannover
 heißt das im Tagesplan ganz offiziell
 
-47
+49
 00:03:00,770 --> 00:03:02,299
 Lebendkontrolle.
 
-48
+50
 00:03:02,998 --> 00:03:06,118
 Das Frühstück bringt
 ein anderer Gefangener.
 
-49
+51
 00:03:06,158 --> 00:03:10,459
 Hausarbeiter heißt er auf dem Papier,
 und im Knast sagen sie Kalli zu ihm.
 
-50
+52
 00:03:10,498 --> 00:03:12,669
 Er schiebt den Wagen von Tür zu Tür.
 
-51
+53
 00:03:13,368 --> 00:03:15,929
 Für fast alles gibt es
 hier ein eigenes Wort.
 
-52
+54
 00:03:15,968 --> 00:03:19,968
 Ein katholischer Gefängnisverein
 in Düsseldorf hat sie gesammelt.
 
-53
+55
 00:03:20,008 --> 00:03:21,401
 Die Zelle heißt Hütte.
 
-54
+56
 00:03:21,572 --> 00:03:24,132
 Der Kaffee aus der
 Anstaltsküche heißt Spüli.
 
-55
+57
 00:03:24,171 --> 00:03:28,412
 Die Frikadelle ist ein Ufo, ein
 undefinierbares Fleischobjekt.
 
-56
+58
 00:03:28,451 --> 00:03:30,783
 Und das Klo heißt Bello.
 
-57
+59
 00:03:30,954 --> 00:03:33,024
 Bello wohnt mit im Zimmer.
 
-58
+60
 00:03:33,723 --> 00:03:38,584
 Nach dem Frühstück teilt sich das
 Haus. Die einen gehen zur Arbeit.
 
-59
+61
 00:03:38,623 --> 00:03:42,611
 Die anderen haben keine, und
 für sie geht die Tür wieder zu.
 
-60
-00:03:43,312 --> 00:03:47,951
+62
+00:03:43,312 --> 00:03:47,272
 Wer arbeitet, kommt raus, und das
 ist vielen wichtiger als der Lohn.
 
-61
-00:03:47,991 --> 00:03:55,461
-In Bayern gab es bis zum Sommer 2025
-im Schnitt 2,02 Euro. Pro Stunde.
-
-62
-00:03:55,632 --> 00:03:57,532
-Dann hat das
-Bundesverfassungsgericht gesagt,
-
 63
-00:03:57,572 --> 00:04:01,352
-mit solchen Regeln könne man niemanden
-auf ein Leben draußen vorbereiten,
+00:03:47,312 --> 00:03:54,352
+In Bayern gab es für eine mittlere Arbeit
+bis zum Sommer 2025 noch 2,02 Euro.
 
 64
-00:04:01,391 --> 00:04:04,961
-und seit Juli 2025 sind es dort 3,37 Euro.
+00:03:54,391 --> 00:03:55,421
+Pro Stunde.
 
 65
+00:03:55,632 --> 00:03:59,972
+Das Bundesverfassungsgericht hatte die Regeln
+dafür schon 2023 für verfassungswidrig
+
+66
+00:04:00,012 --> 00:04:04,741
+erklärt, und seit Juli 2025
+sind es dort 3,37 Euro.
+
+67
 00:04:05,662 --> 00:04:09,662
 Wer kein Geld verdient, merkt
 das spätestens beim Einkauf.
 
-66
+68
 00:04:09,701 --> 00:04:13,481
 In Tegel ist der zweimal im Monat.
 
-67
+69
 00:04:13,521 --> 00:04:18,569
 Du kreuzt auf einer Liste an, was du haben
 willst, Kaffee zum Beispiel, oder Tabak.
 
-68
+70
 00:04:18,738 --> 00:04:22,425
 Bezahlt wird vom Lohn oder von
 einem kleinen Taschengeld.
 
-69
+71
 00:04:23,125 --> 00:04:26,885
 Unser Mann hat in der ganzen Zeit
 nur einen Monat lang Arbeit.
 
-70
+72
 00:04:26,925 --> 00:04:32,107
 Sonst sitzt er drinnen, 23 Stunden am
 Tag. Und der andere sitzt auch drinnen.
 
-71
+73
 00:04:32,807 --> 00:04:35,226
 Zwölf Uhr, die Klappe geht auf.
 
-72
+74
 00:04:35,266 --> 00:04:39,947
 In Köln zum Beispiel kommt das
 warme Essen bis an die Zellentür.
 
-73
+75
 00:04:39,987 --> 00:04:44,096
 Du nimmst das Tablett und isst
 dort, wo du auch schläfst.
 
-74
+76
 00:04:44,266 --> 00:04:50,197
 Damit sind wir wieder an dem
 Tisch vom Anfang. Und bei Bello.
 
-75
+77
 00:04:50,896 --> 00:04:54,996
 Zwischen dem Klo und dem Rest
 der Zelle steht eine Holzwand,
 
-76
+78
 00:04:55,036 --> 00:04:59,896
 die man verstellen kann. Im
 Knast heißt so etwas Schamwand.
 
-77
+79
 00:04:59,937 --> 00:05:01,966
 Sie verdeckt ein Stück, mehr nicht.
 
-78
+80
 00:05:02,137 --> 00:05:07,906
 Jetzt überleg mal, was so eine Wand alles
 durchlässt. Jedes Geräusch. Jeden Geruch.
 
-79
+81
 00:05:08,076 --> 00:05:13,036
 In der Akte steht es ziemlich deutlich,
 ein unerträgliches Gemisch aus Rauch,
 
-80
+82
 00:05:13,076 --> 00:05:18,079
 Körpern und Toilette. Und einen Meter
 weiter steht das Essen auf dem Tisch.
 
-81
+83
 00:05:18,778 --> 00:05:23,207
 Was macht man da? Man wartet,
 bis der andere draußen ist.
 
-82
+84
 00:05:23,247 --> 00:05:25,026
 Nur geht der andere ja nicht raus.
 
-83
-00:05:25,197 --> 00:05:29,164
-Also dreht er sich zur Wand, oder
-er macht den Fernseher lauter.
-
-84
-00:05:29,204 --> 00:05:32,779
-Man redet nicht darüber. Man
-hofft, dass es schnell geht.
-
 85
-00:05:32,949 --> 00:05:36,776
-Und am nächsten Tag ist es
-wieder dasselbe, nur umgekehrt.
+00:05:25,197 --> 00:05:28,637
+Vielleicht dreht er sich zur Wand,
+oder er macht den Fernseher lauter.
 
 86
+00:05:28,677 --> 00:05:30,740
+Eine richtige Tür ersetzt das nicht.
+
+87
+00:05:32,949 --> 00:05:35,011
+Und morgen ist es vielleicht umgekehrt.
+
+88
 00:05:37,475 --> 00:05:40,815
 Hier drin wird übrigens alles
 geteilt, auch die Kleinigkeiten.
 
-87
+89
 00:05:40,855 --> 00:05:44,646
 Wer darf zuerst ans
 Waschbecken? Wer schläft oben?
 
-88
+90
 00:05:44,815 --> 00:05:50,928
 Wann geht das Licht aus? Zu Hause gehst du
 nach einem Streit in ein anderes Zimmer.
 
-89
+91
 00:05:50,968 --> 00:05:52,413
 Hier gibt es kein anderes Zimmer.
 
-90
+92
 00:05:53,112 --> 00:05:58,023
 Eine Sache kannst du gerade besser als
 die beiden. Du kannst jederzeit gehen.
 
-91
+93
 00:05:58,192 --> 00:06:03,612
 Wenn du trotzdem bleibst, dann abonnier
 den Kanal und tipp auf die Glocke,
 
-92
+94
 00:06:03,653 --> 00:06:06,564
 wir machen dir auch bei der
 nächsten Folge die Tür auf.
 
-93
+95
 00:06:07,264 --> 00:06:10,649
 Am Nachmittag kommt für die beiden
 der beste Moment des Tages.
 
-94
+96
 00:06:10,689 --> 00:06:13,919
 Eine Stunde an der frischen
 Luft, die steht jedem zu.
 
-95
+97
 00:06:13,959 --> 00:06:18,367
 Freistunde heißt das, auch wenn
 man dabei meistens im Kreis geht.
 
-96
+98
 00:06:18,536 --> 00:06:23,245
 Im Gesetz steht allerdings ein kleiner
 Zusatz: wenn das Wetter es zulässt.
 
-97
-00:06:23,944 --> 00:06:28,704
+99
+00:06:23,944 --> 00:06:28,584
 Und einmal im Monat gibt es etwas,
 worauf hier viele noch mehr warten.
 
-98
-00:06:28,745 --> 00:06:33,762
-Dann kommt Besuch. Eine Stunde im Monat,
-mehr garantiert das Gesetz nicht.
-
-99
-00:06:33,932 --> 00:06:37,311
-Danach geht der eine zum
-Parkplatz und fährt nach Hause,
-
 100
-00:06:37,351 --> 00:06:42,242
-und der andere geht zurück zu dem
-Mann auf dem Etagenbett und zu Bello.
+00:06:28,625 --> 00:06:33,576
+Dann kommt Besuch. Eine Stunde im Monat,
+mehr hat das Bundesgesetz nicht garantiert.
 
 101
+00:06:33,932 --> 00:06:35,771
+Danach fährt der Besuch nach Hause,
+
+102
+00:06:35,812 --> 00:06:40,173
+und der Gefangene geht zurück zu dem
+Mann auf dem Etagenbett und zu Bello.
+
+103
 00:06:42,942 --> 00:06:46,621
 Vom Hof aus sieht man auch,
 wie groß so ein Haus ist.
 
-102
+104
 00:06:46,661 --> 00:06:51,442
 Das ist Berlin-Moabit, gebaut ab 1877.
 
-103
+105
 00:06:51,482 --> 00:06:55,067
 Fünf Flügel laufen wie ein
 Stern auf eine Mitte zu.
 
-104
+106
 00:06:55,237 --> 00:06:59,436
 Dort steht eine Halle, 26 Meter
 hoch, mit einer Kuppel obendrauf.
 
-105
+107
 00:06:59,476 --> 00:07:04,716
 Wer unten in der Mitte steht, sieht
 alle Flügel und alle Zellentüren,
 
-106
+108
 00:07:04,757 --> 00:07:06,958
 und er muss dafür keinen Schritt gehen.
 
-107
+109
 00:07:07,127 --> 00:07:11,207
 Alles ist darauf gebaut, dass
 man die Gefangenen sieht.
 
-108
+110
 00:07:11,247 --> 00:07:14,855
 Dass sie auch einmal keiner
 sieht, das war nicht vorgesehen.
 
-109
+111
 00:07:15,555 --> 00:07:17,555
 Hinter diesen Türen war es noch enger.
 
-110
+112
 00:07:17,595 --> 00:07:23,414
 Im Februar 2013 lässt die Anstalt eine
 Reporterin vom Deutschlandfunk hinein.
 
-111
+113
 00:07:23,454 --> 00:07:27,290
 Sie steht in einer Zelle für
 einen, mit 5,7 Quadratmetern.
 
-112
+114
 00:07:27,461 --> 00:07:32,240
 Der Gefangene sitzt auf seiner Liege
 und weiß kaum, wohin mit den Beinen,
 
-113
+115
 00:07:32,281 --> 00:07:34,040
 so nah steht der Tisch.
 
-114
+116
 00:07:34,081 --> 00:07:38,430
 Länger als zwei Wochen soll hier eigentlich
 keiner bleiben, sagt der Dienstleiter.
 
-115
+117
 00:07:38,600 --> 00:07:41,696
 Aber wenn das Haus voll
 ist, dann dauert es eben.
 
-116
+118
 00:07:42,396 --> 00:07:45,855
 Und dann ist da noch die Dusche.
 
-117
+119
 00:07:45,896 --> 00:07:48,755
 In der Zelle gibt es oft
 nur ein Waschbecken,
 
-118
+120
 00:07:48,795 --> 00:07:52,625
 und in manchen Häusern kommt
 da nur kaltes Wasser heraus.
 
-119
+121
 00:07:52,795 --> 00:07:57,175
 In einer Anstalt in Nordrhein-Westfalen
 durfte man montags und donnerstags duschen.
 
-120
+122
 00:07:57,216 --> 00:07:59,872
 Ein Gefangener wollte
 jeden Tag und hat geklagt.
 
-121
-00:08:00,572 --> 00:08:05,032
+123
+00:08:00,572 --> 00:08:04,452
 Das Oberlandesgericht Hamm
 hat Anfang 2016 entschieden.
 
-122
-00:08:05,072 --> 00:08:07,712
-Einen Anspruch auf eine
-tägliche Dusche gibt es nicht.
+124
+00:08:04,492 --> 00:08:07,952
+Auf eine tägliche Dusche hatte
+dieser Gefangene keinen Anspruch.
 
-123
-00:08:07,752 --> 00:08:11,132
+125
+00:08:07,992 --> 00:08:11,192
 Aber an mindestens vier Tagen in der Woche
 muss man sich mit warmem Wasser waschen
 
-124
-00:08:11,173 --> 00:08:11,735
+126
+00:08:11,233 --> 00:08:11,862
 können.
 
-125
+127
 00:08:11,906 --> 00:08:14,985
 Zwei Duschtage waren also zu wenig.
 
-126
+128
 00:08:15,026 --> 00:08:18,115
 In einer Zelle zu zweit
 merkt das auch der andere.
 
-127
+129
 00:08:18,815 --> 00:08:22,515
 Halb sechs, Abendessen.
 Danach geht es schnell.
 
-128
+130
 00:08:22,555 --> 00:08:25,615
 In der Anstalt Köln ist um 21 Uhr Schluss,
 
-129
+131
 00:08:25,656 --> 00:08:29,245
 in Tegel nach der Hausordnung für
 viele schon um Viertel vor acht.
 
-130
+132
 00:08:29,415 --> 00:08:34,296
 Am Wochenende geht die Tür dort sogar
 um Viertel vor fünf zu, am Nachmittag.
 
-131
+133
 00:08:34,336 --> 00:08:37,206
 Dann bleibt sie zu bis
 zum nächsten Morgen.
 
-132
+134
 00:08:37,905 --> 00:08:41,003
 Das ist die Zeit, für die
 es den Fernseher gibt.
 
-133
+135
 00:08:41,043 --> 00:08:47,036
 In Bayern hat der Strom dafür im Schnitt
 1,56 Euro im Monat gekostet und der Strom
 
-134
+136
 00:08:47,076 --> 00:08:49,197
 für den Wasserkocher 1,29 Euro.
 
-135
+137
 00:08:49,366 --> 00:08:55,267
 Klingt nach nichts. Bei zwei Euro
 Stundenlohn, wie damals, rechnest du anders.
 
-136
+138
 00:08:55,307 --> 00:08:57,883
 Und zu zweit musst du dich auch
 noch auf ein Programm einigen.
 
-137
+139
 00:08:58,582 --> 00:09:00,663
 Ein Handy darf hier keiner haben.
 
-138
+140
 00:09:00,702 --> 00:09:04,442
 Telefoniert wird über die Anlage
 der Anstalt, wenn sie es genehmigt,
 
-139
+141
 00:09:04,482 --> 00:09:06,263
 und jede Minute kostet.
 
-140
+142
 00:09:06,432 --> 00:09:12,533
 In Hamburg waren es 2022 knapp fünf Cent
 ins Festnetz und gut sieben Cent auf ein
 
-141
+143
 00:09:12,572 --> 00:09:16,005
 Handy. Wer draußen Kinder hat,
 rechnet da ziemlich genau mit.
 
-142
+144
 00:09:16,706 --> 00:09:19,966
 Wenn nachts etwas ist, gibt
 es einen Knopf in der Wand.
 
-143
+145
 00:09:20,005 --> 00:09:24,985
 Im Knast heißt das, auf Ampel gehen, weil
 draußen vor der Tür eine Lampe angeht.
 
-144
+146
 00:09:25,025 --> 00:09:28,148
 Und dann wartet man, bis jemand kommt.
 
-145
+147
 00:09:28,847 --> 00:09:33,868
 Jetzt liegen sie da, einer oben, einer
 unten. Du hörst den anderen atmen.
 
-146
+148
 00:09:33,908 --> 00:09:35,739
 Du hörst, wenn er sich umdreht.
 
-147
+149
 00:09:35,908 --> 00:09:40,411
 Und wenn er nachts aufsteht, dann
 hörst du auch, wohin er geht.
 
-148
+150
 00:09:40,451 --> 00:09:41,798
 Weit ist es ja nicht.
 
-149
+151
 00:09:42,498 --> 00:09:43,738
 Das war ein Tag.
 
-150
+152
 00:09:43,778 --> 00:09:49,458
 Unser Mann zählt am Ende 151, in mehreren
 Zellen und in zwei Gefängnissen.
 
-151
+153
 00:09:49,498 --> 00:09:55,048
 Im März 2008 schreibt er alles auf und will
 das Land Nordrhein-Westfalen verklagen.
 
-152
+154
 00:09:55,217 --> 00:09:59,988
 Geld für einen Prozess hat er nicht,
 also beantragt er Prozesskostenhilfe.
 
-153
+155
 00:10:00,028 --> 00:10:02,849
 Das Land streitet mit ihm
 über die genaue Dauer.
 
-154
+156
 00:10:02,889 --> 00:10:05,899
 Aber dass die Zellen so
 ausgesehen haben, das gibt es zu.
 
-155
+157
 00:10:06,599 --> 00:10:10,038
 Das Landgericht Köln lehnt trotzdem ab.
 
-156
+158
 00:10:10,078 --> 00:10:13,918
 Es gibt ihm nicht einmal
 die Hilfe für den Prozess.
 
-157
+159
 00:10:13,958 --> 00:10:17,855
 Und hier ist die Begründung vom
 Anfang, jedenfalls ein Teil davon.
 
-158
+160
 00:10:18,024 --> 00:10:21,345
 Er habe sich nicht förmlich bei einem
 Gericht beschwert, solange er drin war.
 
-159
+161
 00:10:21,384 --> 00:10:24,504
 Damit habe er zu erkennen gegeben,
 
-160
+162
 00:10:24,544 --> 00:10:28,034
 dass er das alles gar nicht als
 menschenunwürdig empfunden habe.
 
-161
+163
 00:10:28,735 --> 00:10:35,095
 Lass das kurz stehen. Er hat um eine
 andere Zelle gebeten, mehr als einmal.
 
-162
+164
 00:10:35,134 --> 00:10:37,437
 Man hat ihn auf die Warteliste gesetzt.
 
-163
+165
 00:10:37,606 --> 00:10:41,567
 Und jetzt heißt es, so schlimm
 könne es nicht gewesen sein,
 
-164
+166
 00:10:41,606 --> 00:10:44,777
 sonst hätte er ja das
 richtige Formular genommen.
 
-165
+167
 00:10:45,476 --> 00:10:49,716
 Das nächste Gericht sieht es genauso.
 Dann geht der Fall nach Karlsruhe.
 
-166
+168
 00:10:49,756 --> 00:10:56,183
 Und im Februar 2011 heben drei Verfassungsrichter
 beide Beschlüsse auf, einstimmig.
 
-167
+169
 00:10:56,884 --> 00:11:00,288
 Geld sprechen sie ihm nicht zu,
 darum ging es hier noch gar nicht.
 
-168
+170
 00:11:00,327 --> 00:11:05,378
 Aber sie sagen, so darf man ihm die
 Tür zum Gericht nicht zumachen.
 
-169
+171
 00:11:05,548 --> 00:11:09,788
 Und sie zählen auf, worauf es
 in so einer Zelle ankommt.
 
-170
+172
 00:11:09,827 --> 00:11:11,388
 Wie viel Boden hat jeder für sich?
 
-171
+173
 00:11:11,427 --> 00:11:15,725
 Und ist das Klo wirklich
 abgetrennt, mit eigener Lüftung?
 
-172
+174
 00:11:15,894 --> 00:11:17,644
 Hier war es das nicht.
 
-173
+175
 00:11:17,683 --> 00:11:21,364
 Und ob ein Mensch auf seine
 Würde überhaupt verzichten kann,
 
-174
+176
 00:11:21,403 --> 00:11:25,537
 nur weil er still bleibt, das hätte das
 Landgericht nicht einfach annehmen dürfen.
 
-175
+177
 00:11:26,236 --> 00:11:29,977
 Es hatte schon vorher so einen Fall
 gegeben, und der war noch enger.
 
-176
+178
 00:11:30,017 --> 00:11:34,017
 Fünf Männer in einem Raum
 mit 16 Quadratmetern,
 
-177
+179
 00:11:34,057 --> 00:11:37,377
 das Klo nur hinter einem
 Sichtschutz, zwei Tage lang.
 
-178
+180
 00:11:37,417 --> 00:11:39,359
 Menschenunwürdig, sagten die Richter.
 
-179
+181
 00:11:39,528 --> 00:11:43,155
 Geld gab es trotzdem keins, auch
 weil es nur zwei Tage waren.
 
-180
+182
 00:11:43,855 --> 00:11:47,936
 Wie es aussieht, wenn einer
 gewinnt, zeigt Detmold.
 
-181
+183
 00:11:47,975 --> 00:11:49,916
 Dort sitzt 2009 ein Mann,
 
-182
+184
 00:11:49,956 --> 00:11:53,576
 die meiste Zeit mit einem zweiten
 auf gut neun Quadratmetern,
 
-183
+185
 00:11:53,615 --> 00:11:55,206
 auch dort mit Schamwand.
 
-184
+186
 00:11:55,375 --> 00:11:59,216
 Das Oberlandesgericht Hamm
 rechnet Tag für Tag ab.
 
-185
+187
 00:11:59,255 --> 00:12:05,475
 20 Euro, wenn er den ganzen Tag drin
 war. 15 Euro, wenn er zur Arbeit durfte.
 
-186
+188
 00:12:05,515 --> 00:12:08,365
 Zusammen macht das 1.255 Euro.
 
-187
+189
 00:12:09,066 --> 00:12:11,485
 Und jetzt wird es seltsam.
 
-188
+190
 00:12:11,525 --> 00:12:18,126
 Stell das gleiche offene Klo in eine
 Zelle, in der du allein wohnst.
 
-189
+191
 00:12:18,166 --> 00:12:22,235
 Dann reicht das für sich genommen
 nicht, um deine Würde zu verletzen.
 
-190
+192
 00:12:22,405 --> 00:12:25,946
 So hat es der Bundesgerichtshof
 2013 entschieden.
 
-191
+193
 00:12:25,985 --> 00:12:30,066
 Das Klo ist dasselbe, und die
 Wand davor ist auch dieselbe.
 
-192
+194
 00:12:30,105 --> 00:12:31,796
 Es fehlt nur der zweite Mensch.
 
-193
-00:12:32,495 --> 00:12:34,713
-Darum ging es also die ganze Zeit.
-
-194
-00:12:34,753 --> 00:12:37,802
-Acht Quadratmeter für einen
-sind eng, aber erlaubt.
-
 195
-00:12:37,842 --> 00:12:41,757
+00:12:32,495 --> 00:12:36,316
+Darum ging es also die ganze
+Zeit, und nicht nur um die Größe.
+
+196
+00:12:36,355 --> 00:12:40,276
 Acht Quadratmeter für zwei,
 und keine Tür vor dem Klo,
 
-196
-00:12:41,797 --> 00:12:43,547
+197
+00:12:40,316 --> 00:12:42,498
 das haben die Gerichte
 nicht mehr hingenommen.
 
-197
+198
 00:12:44,246 --> 00:12:46,187
 Seitdem hat sich etwas getan.
 
-198
+199
 00:12:46,226 --> 00:12:49,807
 In Moabit haben sie winzige Zellen
 zu größeren zusammengelegt,
 
-199
+200
 00:12:49,846 --> 00:12:53,216
 mit dem Klo in einem eigenen kleinen Raum.
 
-200
+201
 00:12:53,386 --> 00:12:55,466
 Und wer in Baden-Württemberg
 heute ein Gefängnis baut,
 
-201
+202
 00:12:55,506 --> 00:13:01,147
 muss jedem mindestens sieben Quadratmeter
 geben, wenn sie zu mehreren wohnen.
 
-202
+203
 00:13:01,187 --> 00:13:05,447
 Das Klo kommt hinter eine richtige
 Wand, mit Lüftung, und zählt nicht mit.
 
-203
+204
 00:13:06,148 --> 00:13:09,548
 Damit könnte die Geschichte zu
 Ende sein. Ist sie aber nicht.
 
-204
+205
 00:13:09,587 --> 00:13:15,633
 Im Oktober 2025 stehen Prüfer in der Anstalt
 Ravensburg, auch in Baden-Württemberg.
 
-205
+206
 00:13:15,802 --> 00:13:20,143
 Sie kommen von der Nationalen
 Stelle zur Verhütung von Folter.
 
-206
+207
 00:13:20,182 --> 00:13:24,763
 Die sieht in Deutschland nach, ob
 Menschen anständig eingesperrt sind.
 
-207
+208
 00:13:24,802 --> 00:13:29,241
 Und dort sind wieder Zellen, die für
 einen gebaut sind, mit zweien belegt.
 
-208
+209
 00:13:29,412 --> 00:13:35,282
 Manche haben 8,73 Quadratmeter, und
 das Bad ist da schon mitgezählt.
 
-209
+210
 00:13:35,981 --> 00:13:39,961
 Die Prüfer schreiben, so dürfen
 diese Räume nicht verwendet werden.
 
-210
+211
 00:13:40,001 --> 00:13:42,642
 Auch dann nicht, wenn
 beide einverstanden sind.
 
-211
+212
 00:13:42,682 --> 00:13:44,991
 Auf seine Würde könne
 man nicht verzichten.
 
-212
+213
 00:13:45,692 --> 00:13:51,432
 Das ist fast der Satz, der dem Mann
 mit den 151 Tagen damals gefehlt hat.
 
-213
+214
 00:13:51,471 --> 00:13:54,163
 Was aus ihm geworden
 ist, wissen wir nicht.
 
-214
+215
 00:13:54,332 --> 00:13:57,078
 Karlsruhe hat seinen Fall
 nach Köln zurückgeschickt,
 
-215
+216
 00:13:57,118 --> 00:13:59,716
 und dort verliert sich für uns die Spur.
 
-216
+217
 00:13:59,755 --> 00:14:03,971
 Ob er je einen Euro gesehen hat,
 haben wir in keiner Quelle gefunden.
 
-217
+218
 00:14:04,672 --> 00:14:06,897
 Aber seinen Raum kennst du jetzt.
 
-218
+219
 00:14:06,937 --> 00:14:11,810
 Ein Tisch, zwei Stühle, ein Etagenbett,
 und einen Meter weiter eine Wand,
 
-219
+220
 00:14:11,850 --> 00:14:16,366
 die keine ist. Heute Abend gehst du ins
 Bad und machst die Tür hinter dir zu.
 
-220
+221
 00:14:16,537 --> 00:14:19,317
 Achte mal darauf, wie sich das anhört.
 
-221
+222
 00:14:19,356 --> 00:14:23,697
 Und wenn du magst, schreib in die
 Kommentare, was für dich schlimmer wäre,
 
-222
+223
 00:14:23,736 --> 00:14:26,586
 die Enge oder dass nie eine Tür zugeht.
 
-223
+224
 00:14:27,285 --> 00:14:31,466
 Beim nächsten Mal wohnen wieder
 mehrere Menschen auf wenig Platz.
 
-224
+225
 00:14:31,505 --> 00:14:35,716
 Nur haben die sich das ausgesucht, und
 ihr Haus steht alle paar Wochen woanders.
 
-225
+226
 00:14:35,885 --> 00:14:41,246
 Bis dahin geht hier das Licht aus, dann
 die Klappe zu und zuletzt die Tür.
