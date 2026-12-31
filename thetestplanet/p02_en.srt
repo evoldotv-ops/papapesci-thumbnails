@@ -1,0 +1,1247 @@
+1
+00:00:00,390 --> 00:00:02,944
+This animal has sixteen minutes to live.
+
+2
+00:00:03,786 --> 00:00:07,833
+The grey line behind it looks like a mountain range. It isn't.
+
+3
+00:00:08,353 --> 00:00:10,907
+It's water, twelve hundred metres high,
+
+4
+00:00:11,138 --> 00:00:13,894
+and on this planet it comes round once every hour.
+
+5
+00:00:14,843 --> 00:00:16,094
+You may know the place.
+
+6
+00:00:16,954 --> 00:00:18,766
+It's the planet from Interstellar,
+
+7
+00:00:18,917 --> 00:00:22,250
+where one hour on the surface costs you seven years at home.
+
+8
+00:00:23,231 --> 00:00:26,725
+I took the numbers behind that scene, built a world out of them,
+
+9
+00:00:26,875 --> 00:00:29,167
+and put life on it to see what would happen.
+
+10
+00:00:30,158 --> 00:00:32,930
+Some of those numbers hold up better than I expected.
+
+11
+00:00:34,031 --> 00:00:37,545
+One of them cooked the whole planet before the first wave arrived.
+
+12
+00:00:38,365 --> 00:00:42,888
+And I let it run for so long that by the end there wasn't a single star left in
+
+13
+00:00:42,908 --> 00:00:43,609
+the sky.
+
+14
+00:00:44,569 --> 00:00:48,362
+Before we start, look at the wave, about halfway up.
+
+15
+00:00:49,103 --> 00:00:50,875
+There's a thin line of light in it.
+
+16
+00:00:51,615 --> 00:00:55,950
+I saw it on the last day of the run and took it for a mistake in my own code.
+
+17
+00:00:56,509 --> 00:00:57,320
+Remember it.
+
+18
+00:00:59,262 --> 00:01:00,674
+So, the numbers.
+
+19
+00:01:01,716 --> 00:01:06,301
+White on the screen means somebody measured it. Blue means it's calculated.
+
+20
+00:01:06,902 --> 00:01:08,433
+Orange means I made it up.
+
+21
+00:01:09,013 --> 00:01:11,165
+The animals are orange, all of them,
+
+22
+00:01:11,257 --> 00:01:13,388
+and I'll tell you at the end where I cheated.
+
+23
+00:01:14,265 --> 00:01:17,397
+The black hole weighs as much as a hundred million suns.
+
+24
+00:01:18,478 --> 00:01:23,185
+The planet circles so close to it that time down there runs sixty-one thousand
+
+25
+00:01:23,204 --> 00:01:26,106
+times slower than it does for us. That's blue.
+
+26
+00:01:27,007 --> 00:01:29,700
+The physicist Kip Thorne worked it out for the film,
+
+27
+00:01:30,072 --> 00:01:33,706
+and a few years later he had a Nobel Prize, for something else.
+
+28
+00:01:34,688 --> 00:01:37,927
+From the ground that thing would cover forty percent of the sky.
+
+29
+00:01:38,771 --> 00:01:41,429
+I've drawn it smaller, or you'd see nothing else.
+
+30
+00:01:42,415 --> 00:01:44,105
+The waves are his as well.
+
+31
+00:01:44,947 --> 00:01:49,662
+The planet always turns the same face to the black hole, but it rocks a little,
+
+32
+00:01:49,792 --> 00:01:52,024
+back and forth, about once an hour.
+
+33
+00:01:52,864 --> 00:01:55,576
+And when you rock a planet, the sea comes along.
+
+34
+00:01:56,569 --> 00:01:58,700
+How big is twelve hundred metres?
+
+35
+00:01:59,721 --> 00:02:03,793
+The highest mark a wave has ever left on Earth is in a bay in Alaska,
+
+36
+00:02:04,004 --> 00:02:05,474
+from nineteen fifty-eight.
+
+37
+00:02:06,436 --> 00:02:10,948
+It tore the forest off a mountainside up to five hundred and twenty-four metres.
+
+38
+00:02:11,329 --> 00:02:15,221
+Ours would clear that mark twice and still have room for a cathedral.
+
+39
+00:02:16,122 --> 00:02:18,474
+Then I did a sum the film never mentions.
+
+40
+00:02:19,336 --> 00:02:23,993
+Water that deep travels at about four hundred and forty-five kilometres an hour.
+
+41
+00:02:24,935 --> 00:02:27,087
+So if a wave passes you every hour,
+
+42
+00:02:27,278 --> 00:02:31,115
+the next one is only four hundred and forty-five kilometres behind it.
+
+43
+00:02:32,028 --> 00:02:33,780
+Which means there isn't one wave.
+
+44
+00:02:34,479 --> 00:02:38,832
+Go all the way round a planet the size of Earth and ninety of them fit.
+
+45
+00:02:39,712 --> 00:02:44,725
+Ninety walls of water, one behind the other, and no coast anywhere to stop them.
+
+46
+00:02:45,718 --> 00:02:47,169
+You would see yours coming.
+
+47
+00:02:48,390 --> 00:02:52,153
+It's so tall that its crest climbs over the horizon a hundred and twenty
+
+48
+00:02:52,174 --> 00:02:56,307
+kilometres away, and from there it needs a little over sixteen minutes.
+
+49
+00:02:57,508 --> 00:03:00,920
+Everything that ever lived on this planet had to live with that number.
+
+50
+00:03:01,919 --> 00:03:08,503
+Fine. Black hole, planet, clock. I poured in the first ocean and leaned back.
+
+51
+00:03:09,105 --> 00:03:10,498
+It never touched the ground.
+
+52
+00:03:14,430 --> 00:03:16,985
+The rock was at eight hundred and ninety degrees.
+
+53
+00:03:17,825 --> 00:03:22,936
+I looked for a bug and there wasn't one. The heat was coming down from the sky.
+
+54
+00:03:23,616 --> 00:03:26,973
+From the empty part of it, the black bits between the stars.
+
+55
+00:03:27,936 --> 00:03:32,211
+There's a faint glow in every direction out there, left over from the Big Bang.
+
+56
+00:03:33,252 --> 00:03:36,366
+We've measured it about as carefully as anything we've ever measured.
+
+57
+00:03:37,187 --> 00:03:40,060
+It's not quite three degrees above absolute zero.
+
+58
+00:03:40,860 --> 00:03:42,873
+Nothing in nature is more harmless.
+
+59
+00:03:43,775 --> 00:03:47,909
+But light that falls towards a black hole picks up energy on the way down.
+
+60
+00:03:48,651 --> 00:03:53,277
+And this planet's clock is so slow that seventeen hours of sky arrive every
+
+61
+00:03:53,298 --> 00:03:58,264
+second. Three physicists in the Czech Republic worked out what that adds up to.
+
+62
+00:03:59,164 --> 00:04:02,299
+They did it for exactly this planet, because of the film.
+
+63
+00:04:03,375 --> 00:04:06,766
+Four hundred and twenty kilowatts on every square metre,
+
+64
+00:04:07,157 --> 00:04:09,627
+three hundred times what we get from the sun.
+
+65
+00:04:10,608 --> 00:04:13,620
+If there really are waves on that planet, they wrote,
+
+66
+00:04:13,689 --> 00:04:16,000
+they might be made of molten aluminium.
+
+67
+00:04:17,007 --> 00:04:20,060
+So the astronauts in that scene were never going to drown.
+
+68
+00:04:20,701 --> 00:04:23,375
+They'd have been grilled before the hatch was fully open.
+
+69
+00:04:24,295 --> 00:04:28,552
+And I had a planet with no water, a sky that worked like a toaster,
+
+70
+00:04:28,802 --> 00:04:31,315
+and nothing alive for as far as I could scroll.
+
+71
+00:04:32,331 --> 00:04:33,982
+I could have moved it further out.
+
+72
+00:04:34,521 --> 00:04:36,553
+The sky cools down if you do that,
+
+73
+00:04:36,704 --> 00:04:41,076
+but then an hour doesn't cost seven years any more, and it's just some planet.
+
+74
+00:04:41,817 --> 00:04:46,660
+So I left it where it was and did the laziest thing I could think of. I waited.
+
+75
+00:04:47,555 --> 00:04:51,988
+It works because the universe is still expanding, and every time it stretches,
+
+76
+00:04:52,139 --> 00:04:53,810
+that old glow gets weaker.
+
+77
+00:04:54,771 --> 00:04:56,843
+For you and me that's hopelessly slow.
+
+78
+00:04:57,963 --> 00:05:02,867
+But this planet isn't on our clock. One minute down there is six weeks up here.
+
+79
+00:05:03,226 --> 00:05:05,999
+One of its years is sixty-one thousand of ours.
+
+80
+00:05:06,980 --> 00:05:08,211
+So I ran it forward.
+
+81
+00:05:09,153 --> 00:05:12,425
+A hundred years, a thousand, a hundred thousand,
+
+82
+00:05:12,795 --> 00:05:16,028
+and the rock went from bright red to dull red to black.
+
+83
+00:05:17,250 --> 00:05:21,372
+At a hundred and twenty-four thousand years our sun swelled up and swallowed the
+
+84
+00:05:21,392 --> 00:05:25,225
+Earth. I nearly missed it. I was watching the thermometer.
+
+85
+00:05:26,161 --> 00:05:28,858
+And at about a hundred and seventy thousand years,
+
+86
+00:05:29,189 --> 00:05:33,348
+on a planet nobody was looking at any more, it started to rain.
+
+87
+00:05:36,271 --> 00:05:40,333
+The first drop hissed and was gone. So was the second.
+
+88
+00:05:41,274 --> 00:05:43,805
+It rained for more than a hundred thousand years,
+
+89
+00:05:44,035 --> 00:05:46,786
+longer than anyone has been painting on cave walls,
+
+90
+00:05:47,216 --> 00:05:50,348
+and it fell on a universe that no longer had an Earth in it.
+
+91
+00:05:51,262 --> 00:05:53,733
+By then the sky wasn't too hot any more.
+
+92
+00:05:54,495 --> 00:05:56,586
+The trouble was that it kept on cooling.
+
+93
+00:05:57,425 --> 00:06:01,759
+So I gave the planet a lamp, the ring of glowing gas around the black hole,
+
+94
+00:06:02,149 --> 00:06:06,411
+set to about as much light as we get from the sun. That setting is orange.
+
+95
+00:06:07,271 --> 00:06:10,463
+I made it up, and I should have asked myself what it runs on.
+
+96
+00:06:14,463 --> 00:06:16,254
+For a while there was just a sea.
+
+97
+00:06:16,954 --> 00:06:20,007
+Knee-deep, warm as a bath and completely flat,
+
+98
+00:06:20,278 --> 00:06:24,483
+with the light coming in low and gold. It never got dark there.
+
+99
+00:06:25,184 --> 00:06:27,937
+If a planet always shows its lamp the same face,
+
+100
+00:06:28,086 --> 00:06:29,778
+there's no such thing as evening.
+
+101
+00:06:31,721 --> 00:06:34,214
+Then the planet rocked, and the water left.
+
+102
+00:06:35,096 --> 00:06:37,389
+It slid away across the rock with a hiss,
+
+103
+00:06:37,620 --> 00:06:40,392
+until the bottom lay bare all the way to the horizon.
+
+104
+00:06:41,074 --> 00:06:44,088
+And sixteen minutes later I found out where it had gone.
+
+105
+00:06:55,098 --> 00:06:57,189
+It takes about two minutes to go over.
+
+106
+00:06:58,211 --> 00:07:01,935
+For those two minutes the pressure down there is a hundred and fifty times what
+
+107
+00:07:01,954 --> 00:07:03,105
+you're sitting in now.
+
+108
+00:07:04,146 --> 00:07:06,798
+Then it drains off, the mirror comes back,
+
+109
+00:07:06,990 --> 00:07:09,180
+and it's as quiet as if nothing had happened.
+
+110
+00:07:10,153 --> 00:07:11,564
+Anything loose was gone.
+
+111
+00:07:12,165 --> 00:07:16,358
+Sand, mud, gravel, all of it was up in the wave somewhere,
+
+112
+00:07:16,550 --> 00:07:19,502
+going round the planet at the speed of a small airliner.
+
+113
+00:07:20,142 --> 00:07:23,776
+What stayed behind was bare polished rock with cracks in it.
+
+114
+00:07:24,516 --> 00:07:28,170
+So that's where life began, in the cracks, and it was slime.
+
+115
+00:07:29,180 --> 00:07:31,913
+It stayed slime for six hundred million years.
+
+116
+00:07:32,634 --> 00:07:35,829
+Now and then something got big enough to stick out of its crack,
+
+117
+00:07:36,199 --> 00:07:38,692
+and within the hour it didn't stick out any more.
+
+118
+00:07:39,634 --> 00:07:42,547
+I kept waiting for something to invent a decent glue.
+
+119
+00:07:43,466 --> 00:07:45,259
+So I looked up the best we've got.
+
+120
+00:07:46,298 --> 00:07:49,862
+A limpet is that little cone on the beach you can't get off the rock with your
+
+121
+00:07:49,882 --> 00:07:50,581
+fingers.
+
+122
+00:07:51,632 --> 00:07:53,684
+People have pulled at them with instruments,
+
+123
+00:07:53,994 --> 00:07:58,367
+and on a very good day its foot holds ten kilos on every square centimetre.
+
+124
+00:07:59,307 --> 00:08:01,673
+The wave pulls with more than seventy.
+
+125
+00:08:02,600 --> 00:08:05,982
+So glue is out. But the limpet has something else.
+
+126
+00:08:06,721 --> 00:08:08,673
+It scrapes its food off the stone,
+
+127
+00:08:09,024 --> 00:08:12,956
+and its teeth are the strongest stuff anyone has ever found in a living thing.
+
+128
+00:08:13,755 --> 00:08:15,086
+It beats spider silk.
+
+129
+00:08:15,726 --> 00:08:19,038
+A strand of it as thin as spaghetti would hold up a small car.
+
+130
+00:08:20,057 --> 00:08:22,591
+I must have checked that crack a thousand times.
+
+131
+00:08:23,392 --> 00:08:26,427
+And then, six hundred and eleven million years in,
+
+132
+00:08:26,778 --> 00:08:29,973
+something about the size of a coin did what no glue could do.
+
+133
+00:08:30,836 --> 00:08:34,881
+When the wave came, it didn't stick to the rock. It bit it.
+
+134
+00:08:35,802 --> 00:08:37,576
+An hour later it was still there.
+
+135
+00:08:38,639 --> 00:08:42,759
+It was also starving, because you can't eat with your mouth full of planet.
+
+136
+00:08:44,311 --> 00:08:47,902
+Give it another fifty million years and it had sorted that out.
+
+137
+00:08:48,822 --> 00:08:49,913
+I called her Button.
+
+138
+00:08:50,893 --> 00:08:52,722
+She's about the size of a dinner plate,
+
+139
+00:08:52,793 --> 00:08:55,543
+with a shell like a river stone and six legs,
+
+140
+00:08:55,855 --> 00:09:01,076
+and every leg ends in a hook made of that tooth. The mouth got its old job back.
+
+141
+00:09:02,025 --> 00:09:06,489
+Let me show you one hour of her life. The wave has just gone over.
+
+142
+00:09:07,129 --> 00:09:11,022
+She unhooks, left front leg first, always that one,
+
+143
+00:09:11,412 --> 00:09:13,903
+and walks out into the shallow water to graze.
+
+144
+00:09:14,924 --> 00:09:16,535
+She's got about forty minutes,
+
+145
+00:09:16,686 --> 00:09:19,076
+and she never goes further than she can walk back.
+
+146
+00:09:20,051 --> 00:09:25,179
+Then the water starts to pull away, and that's the bell. Sixteen minutes.
+
+147
+00:09:25,841 --> 00:09:29,017
+Every Button on the plain turns round in the same second,
+
+148
+00:09:29,368 --> 00:09:31,380
+as if somebody had called them in for dinner.
+
+149
+00:09:32,346 --> 00:09:33,698
+Each of them has a slot,
+
+150
+00:09:34,028 --> 00:09:38,965
+a crack in the rock worn to her own shape by a lifetime of climbing in and out.
+
+151
+00:09:40,027 --> 00:09:42,580
+Button had been using hers for eleven years.
+
+152
+00:09:43,159 --> 00:09:45,874
+She'd sat out ninety-six thousand waves in it.
+
+153
+00:09:46,769 --> 00:09:51,572
+That day there was somebody in it. A young one, hooked in and shut tight.
+
+154
+00:09:52,392 --> 00:09:56,693
+Eleven minutes left. She tried one edge, then the other.
+
+155
+00:09:57,433 --> 00:10:00,065
+Then she gave up on it and started along the ridge,
+
+156
+00:10:00,274 --> 00:10:02,186
+trying every hole she came to.
+
+157
+00:10:03,207 --> 00:10:10,206
+Full. Full. Too small. Six minutes, and you can hear it by now. Four.
+
+158
+00:10:11,148 --> 00:10:15,202
+At the very end of the ridge there was an overhang, just a lip of stone.
+
+159
+00:10:15,803 --> 00:10:19,599
+She went in under it upside down and put all six hooks in.
+
+160
+00:10:24,480 --> 00:10:29,370
+When it drained, she was still hanging there. The ridge she'd come from wasn't.
+
+161
+00:10:30,010 --> 00:10:34,630
+Thirty metres of solid rock, with her slot in it, and the young one in her slot.
+
+162
+00:10:35,567 --> 00:10:37,660
+That's when I understood what I'd set up.
+
+163
+00:10:38,701 --> 00:10:40,595
+The wave takes the stone as well.
+
+164
+00:10:41,515 --> 00:10:43,828
+Only about the width of an atom every hour,
+
+165
+00:10:44,100 --> 00:10:46,894
+but there are almost nine thousand hours in a year,
+
+166
+00:10:47,284 --> 00:10:49,597
+and I'd been counting in millions of years.
+
+167
+00:10:50,624 --> 00:10:54,256
+Leave it running and the whole planet ends up as smooth as an egg,
+
+168
+00:10:54,467 --> 00:10:57,279
+without a ridge or a crack or a slot on it.
+
+169
+00:10:58,120 --> 00:11:01,173
+The last one had about forty million years left.
+
+170
+00:11:02,998 --> 00:11:06,976
+I skipped ahead forty million years and expected an empty plain.
+
+171
+00:11:07,717 --> 00:11:09,051
+It was full of towers.
+
+172
+00:11:13,991 --> 00:11:17,975
+It took me a while to see what they were made of. It was Buttons.
+
+173
+00:11:18,797 --> 00:11:23,452
+When one of them dies, the hooks don't let go, and the shell stays where it is.
+
+174
+00:11:24,212 --> 00:11:27,767
+The next one bites into that shell and dies there in her turn,
+
+175
+00:11:27,918 --> 00:11:29,750
+and the next one bites into hers.
+
+176
+00:11:30,691 --> 00:11:32,984
+They'd made a reef out of not letting go.
+
+177
+00:11:34,125 --> 00:11:38,260
+Some of the blades were three hundred metres high and no thicker than a house,
+
+178
+00:11:38,390 --> 00:11:40,683
+with thousands of slots down the sides,
+
+179
+00:11:40,955 --> 00:11:43,648
+and every one of them stood edge-on to the wave.
+
+180
+00:11:44,609 --> 00:11:45,799
+Nobody planned that.
+
+181
+00:11:46,041 --> 00:11:49,634
+The ones that stood crosswise just weren't there the next hour.
+
+182
+00:11:50,576 --> 00:11:55,253
+It was the first safe place on the planet, and it went the way safe places go.
+
+183
+00:11:56,073 --> 00:11:58,567
+The Buttons got fat, and they got late.
+
+184
+00:11:59,129 --> 00:12:03,534
+When the water left, they'd wait a minute before turning round. Then two.
+
+185
+00:12:04,056 --> 00:12:05,067
+Then five.
+
+186
+00:12:05,972 --> 00:12:09,778
+And one day the wave came in, and it had something in it.
+
+187
+00:12:15,159 --> 00:12:18,962
+I'd been so busy with the ground that I never asked what happened to the ones
+
+188
+00:12:18,982 --> 00:12:23,187
+that got torn off. There'd been hundreds of millions of years of them.
+
+189
+00:12:23,807 --> 00:12:25,619
+Nearly all of them died up there.
+
+190
+00:12:26,259 --> 00:12:30,274
+A few didn't, and their children didn't, and by now they could swim.
+
+191
+00:12:31,214 --> 00:12:36,619
+I called them Rakes. Twenty metres long, flat, and most of it is muscle.
+
+192
+00:12:37,440 --> 00:12:39,871
+A Rake never touches the ground in its life.
+
+193
+00:12:40,732 --> 00:12:42,945
+It rides just behind the front of the wave,
+
+194
+00:12:43,215 --> 00:12:47,539
+comes down past the blade at four hundred kilometres an hour with one long arm
+
+195
+00:12:47,559 --> 00:12:50,152
+out, and takes whoever isn't all the way in.
+
+196
+00:12:51,120 --> 00:12:53,859
+On its first pass it took one Button in nine.
+
+197
+00:12:54,863 --> 00:12:57,761
+It was over in less time than it takes me to say so.
+
+198
+00:12:58,664 --> 00:13:03,200
+So now the wave had teeth, and the Buttons did what frightened animals do.
+
+199
+00:13:04,081 --> 00:13:06,354
+They went looking for a place it didn't reach.
+
+200
+00:13:07,315 --> 00:13:11,690
+On a planet with ninety waves and no coast I'd have bet money there wasn't one.
+
+201
+00:13:12,350 --> 00:13:13,240
+There were two.
+
+202
+00:13:14,125 --> 00:13:17,135
+Take an orange and rock it back and forth with your fingers.
+
+203
+00:13:17,755 --> 00:13:22,687
+The sides swing a long way, but the two points it turns on hardly move at all.
+
+204
+00:13:23,609 --> 00:13:27,860
+This planet has those points too, one at the top and one at the bottom.
+
+205
+00:13:28,740 --> 00:13:30,490
+Each is about as big as France,
+
+206
+00:13:30,682 --> 00:13:33,113
+and by the time the wave gets there it's a ripple.
+
+207
+00:13:34,094 --> 00:13:36,565
+A few thousand Buttons got there by accident.
+
+208
+00:13:37,284 --> 00:13:41,206
+They came over the last ridge with their hooks out and waited for the water to
+
+209
+00:13:41,226 --> 00:13:41,927
+leave.
+
+210
+00:13:42,697 --> 00:13:45,778
+It didn't leave. They waited for about a week.
+
+211
+00:13:46,774 --> 00:13:48,634
+And then one of them lay down.
+
+212
+00:13:51,128 --> 00:13:55,081
+I called it the Still, and I've never seen anything take off like it.
+
+213
+00:13:56,022 --> 00:13:59,474
+Weed grew taller than trees, because nothing tore it out.
+
+214
+00:14:00,215 --> 00:14:02,546
+Some of the Buttons grew to the size of a bus.
+
+215
+00:14:03,187 --> 00:14:06,999
+They lost their hooks, and they lost that business with the left front leg.
+
+216
+00:14:07,620 --> 00:14:10,351
+After thirty million years they'd even lost the clock.
+
+217
+00:14:15,327 --> 00:14:18,703
+In the end nine out of ten animals on the planet lived there.
+
+218
+00:14:19,926 --> 00:14:22,480
+If you'd asked me that night who was going to make it,
+
+219
+00:14:22,671 --> 00:14:24,985
+I'd have pointed at the Still and gone to bed.
+
+220
+00:14:25,899 --> 00:14:28,974
+If you like spending an evening on a planet that doesn't exist,
+
+221
+00:14:29,245 --> 00:14:30,596
+you're very welcome here.
+
+222
+00:14:31,616 --> 00:14:35,591
+Subscribing is free, the bell tells you when the next world is ready,
+
+223
+00:14:35,903 --> 00:14:37,875
+and I'm glad you've come this far with me.
+
+224
+00:14:38,903 --> 00:14:40,495
+I'd also stopped looking up.
+
+225
+00:14:41,515 --> 00:14:45,560
+I'd had the camera on the animals for so long that I hadn't checked the sky in
+
+226
+00:14:45,580 --> 00:14:47,961
+ages. So I tilted it.
+
+227
+00:14:50,802 --> 00:14:52,793
+The other galaxies had gone first.
+
+228
+00:14:53,653 --> 00:14:55,865
+After a million and a half years down there,
+
+229
+00:14:56,134 --> 00:14:59,785
+space had stretched so far that their light couldn't reach us any more.
+
+230
+00:15:00,626 --> 00:15:03,878
+Then our own galaxy ran out of gas to make new stars.
+
+231
+00:15:04,398 --> 00:15:08,210
+What was left were the small red ones, the kind that burn slowly,
+
+232
+00:15:08,379 --> 00:15:13,631
+and they were going out one at a time. I counted them. There were forty-one.
+
+233
+00:15:14,557 --> 00:15:16,356
+And that made me think of my lamp.
+
+234
+00:15:17,947 --> 00:15:19,580
+A black hole doesn't shine.
+
+235
+00:15:20,280 --> 00:15:22,754
+What shines is the gas that's falling into it,
+
+236
+00:15:23,105 --> 00:15:27,731
+and most of that gas comes from stars. No stars, no gas.
+
+237
+00:15:28,373 --> 00:15:32,248
+I'd built a lamp with a fuel tank, and then I'd forgotten to look at the gauge.
+
+238
+00:15:33,292 --> 00:15:35,865
+One point six billion years on the planet.
+
+239
+00:15:36,768 --> 00:15:38,821
+A hundred trillion for everybody else.
+
+240
+00:15:40,003 --> 00:15:42,836
+The paper I'm using is called A Dying Universe,
+
+241
+00:15:43,048 --> 00:15:46,302
+and that's roughly the date it gives for the last ordinary star.
+
+242
+00:15:47,486 --> 00:15:51,484
+It was tiny and very red, and it stood low over the weed.
+
+243
+00:15:52,605 --> 00:15:57,453
+It went out eleven minutes after the wave. I don't know why I wrote that down.
+
+244
+00:16:00,355 --> 00:16:02,005
+The ring took a little longer.
+
+245
+00:16:02,907 --> 00:16:05,798
+It went from white to yellow, then to orange,
+
+246
+00:16:06,048 --> 00:16:08,759
+then to the colour of a stove you've just switched off.
+
+247
+00:16:09,821 --> 00:16:12,852
+And then I was looking at a black circle in a black sky.
+
+248
+00:16:16,861 --> 00:16:18,373
+The Still froze first.
+
+249
+00:16:19,333 --> 00:16:23,826
+I hadn't expected that, but calm water is exactly the kind that freezes.
+
+250
+00:16:24,868 --> 00:16:27,840
+In a few weeks there was ice from one shore to the other,
+
+251
+00:16:28,110 --> 00:16:31,243
+and those big slow animals stood in it up to their shoulders.
+
+252
+00:16:31,982 --> 00:16:33,354
+They didn't know where to go.
+
+253
+00:16:33,914 --> 00:16:35,044
+They'd lost the clock,
+
+254
+00:16:35,395 --> 00:16:38,327
+and the clock was the only thing that had ever told them to move.
+
+255
+00:16:39,336 --> 00:16:40,472
+Nine out of ten.
+
+256
+00:16:41,520 --> 00:16:42,857
+It took eleven years.
+
+257
+00:16:46,816 --> 00:16:48,028
+That left the towers.
+
+258
+00:16:48,990 --> 00:16:52,787
+And out there the wave was still coming, every hour on the hour,
+
+259
+00:16:53,138 --> 00:16:54,831
+only now it was full of ice.
+
+260
+00:16:56,187 --> 00:16:58,659
+The plain froze over between two waves,
+
+261
+00:16:58,809 --> 00:17:01,462
+and then the next one broke it up and took it along.
+
+262
+00:17:02,344 --> 00:17:06,839
+Slabs as big as houses, at four hundred and forty-five kilometres an hour.
+
+263
+00:17:07,539 --> 00:17:09,913
+The first tower went down on the third wave.
+
+264
+00:17:10,713 --> 00:17:13,047
+Some of them had stood for a billion years.
+
+265
+00:17:13,969 --> 00:17:16,280
+There was one Button left on the last blade.
+
+266
+00:17:16,882 --> 00:17:21,837
+She was small, with all six hooks, and she still did left front leg first.
+
+267
+00:17:22,598 --> 00:17:25,330
+I could follow her in the dark because she glowed a little.
+
+268
+00:17:26,112 --> 00:17:30,606
+Most of the animals in our own deep sea do that, and by now so did they.
+
+269
+00:17:31,467 --> 00:17:34,407
+The water pulled back. Sixteen minutes.
+
+270
+00:17:34,989 --> 00:17:37,359
+She turned round, the way they always do,
+
+271
+00:17:37,829 --> 00:17:42,071
+and there was nothing to turn round to. The blade had snapped off at the root.
+
+272
+00:17:42,672 --> 00:17:46,584
+It was flat ice and flat rock, all the way to the edge of the world.
+
+273
+00:17:47,554 --> 00:17:52,709
+Twelve minutes. She walked a circle. Then she walked it again.
+
+274
+00:17:53,548 --> 00:17:55,981
+I had the temperature map open on the other screen,
+
+275
+00:17:56,231 --> 00:18:00,046
+and I was about to shut the whole thing down, because I didn't want to watch.
+
+276
+00:18:00,946 --> 00:18:02,157
+That's when I saw it.
+
+277
+00:18:03,123 --> 00:18:08,008
+Everything on the planet was blue. Ninety below, a hundred below.
+
+278
+00:18:08,969 --> 00:18:13,775
+Everything except ninety thin lines. The waves were above freezing.
+
+279
+00:18:14,615 --> 00:18:17,769
+All that water dragging over all that rock makes heat.
+
+280
+00:18:18,148 --> 00:18:19,941
+It had been making it the whole time,
+
+281
+00:18:20,372 --> 00:18:23,045
+and I'd never noticed because we'd never needed it.
+
+282
+00:18:24,026 --> 00:18:24,938
+Nine minutes.
+
+283
+00:18:25,921 --> 00:18:29,078
+She stopped circling and stood there with her face to the noise.
+
+284
+00:18:29,721 --> 00:18:31,414
+And then she walked towards it.
+
+285
+00:18:54,334 --> 00:18:58,237
+She didn't bite the rock. There was nothing left worth biting.
+
+286
+00:18:59,038 --> 00:19:02,911
+For the first time since that crack, one of them let go on purpose.
+
+287
+00:19:05,112 --> 00:19:10,071
+And four hundred metres up, in the dark, six hooks closed on something hard.
+
+288
+00:19:10,953 --> 00:19:15,041
+It was another Button. And that one was holding on to another one.
+
+289
+00:19:19,942 --> 00:19:24,509
+That's the line I showed you at the start. The light halfway up the wave.
+
+290
+00:19:25,330 --> 00:19:28,105
+I'd spent an hour looking for the mistake in my code,
+
+291
+00:19:28,497 --> 00:19:32,334
+and it was a few hundred thousand animals holding on to each other's shells.
+
+292
+00:19:33,304 --> 00:19:36,346
+It's the same reef. It just travels now.
+
+293
+00:19:37,547 --> 00:19:41,298
+The ones on the outside get cold and are passed along to the middle,
+
+294
+00:19:41,469 --> 00:19:45,882
+and the Rakes still hunt along the edge, so nobody up there is fat or late.
+
+295
+00:19:46,843 --> 00:19:50,855
+But it's four degrees above freezing in there, and it has been ever since.
+
+296
+00:19:51,886 --> 00:19:56,450
+I pulled the camera back as far as it goes. No stars, no ring.
+
+297
+00:19:57,089 --> 00:20:01,782
+A black planet in front of a black hole, and down its side, from pole to pole,
+
+298
+00:20:02,053 --> 00:20:03,683
+ninety thin lines of light.
+
+299
+00:20:08,663 --> 00:20:12,872
+I'd spent nearly two billion years thinking of that wave as the thing that kills
+
+300
+00:20:12,892 --> 00:20:13,592
+everybody.
+
+301
+00:20:14,525 --> 00:20:19,013
+It does. It was also the last warm place I could find anywhere.
+
+302
+00:20:20,515 --> 00:20:24,880
+So where did I cheat? The animals, obviously, and the lamp.
+
+303
+00:20:25,800 --> 00:20:28,054
+And something has to keep that planet rocking.
+
+304
+00:20:28,934 --> 00:20:32,950
+Left alone, it would probably settle down after a million years or so.
+
+305
+00:20:33,631 --> 00:20:35,041
+I just kept on pushing it.
+
+306
+00:20:35,823 --> 00:20:38,856
+That's the biggest lie in this run, and now you know it.
+
+307
+00:20:39,804 --> 00:20:44,278
+What I didn't make up is the sky that cooks you, the tooth, and the clock.
+
+308
+00:20:45,057 --> 00:20:49,261
+And about that clock. You've been here for a bit more than twenty minutes.
+
+309
+00:20:49,961 --> 00:20:51,673
+If you'd watched this from down there,
+
+310
+00:20:51,884 --> 00:20:54,875
+it would be the summer of twenty twenty-nine at home by now.
+
+311
+00:20:55,893 --> 00:20:59,702
+So tell me what you'd have missed. I'd honestly like to know.
+
+312
+00:21:00,704 --> 00:21:04,681
+And if you're wondering about Button, she's in the fourth wave from the left.
